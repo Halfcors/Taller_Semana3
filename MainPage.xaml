@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Taller_Semana3.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="15"
+                             BackgroundColor="#1e1e1e">
+
+            <!-- Imagen -->
+            <Image Source="dotnet_bot.png"
+                   HeightRequest="100"
+                   HorizontalOptions="Center"/>
+
+            <!-- Título -->
+            <Label Text="Formulario de Datos"
+                   FontSize="28"
+                   TextColor="White"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+
+            <!-- Campos -->
+            <Entry x:Name="txtNombre"
+                   Placeholder="Ingrese nombre"
+                   TextColor="White"
+                   BackgroundColor="#2d2d2d"/>
+
+            <Entry x:Name="txtApellido"
+                   Placeholder="Ingrese apellido"
+                   TextColor="White"
+                   BackgroundColor="#2d2d2d"/>
+
+            <Entry x:Name="txtCorreo"
+                   Placeholder="Ingrese correo"
+                   TextColor="White"
+                   BackgroundColor="#2d2d2d"/>
+
+            <Entry x:Name="txtSalario"
+                   Placeholder="Ingrese salario"
+                   Keyboard="Numeric"
+                   TextColor="White"
+                   BackgroundColor="#2d2d2d"/>
+
+            <!-- Botón -->
+            <Button Text="Ver Resultado"
+                    BackgroundColor="#7e57c2"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Clicked="OnIrResultado"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
